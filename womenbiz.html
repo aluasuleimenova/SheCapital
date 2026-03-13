@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>She Capital — Финансовая свобода для женщин</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="womenbiz.css">
+</head>
+<body>
+<!-- CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follow" id="cursor-follow"></div>
+<!-- NAV -->
+<nav id="nav">
+  <a href="#" class="nav-logo">She Capital</a>
+  <ul class="nav-links">
+    <li><a href="#for-whom">Для кого</a></li>
+    <li><a href="#modules">Обучение</a></li>
+    <li><a href="#tools">Инструменты</a></li>
+    <li><a href="#reviews">Истории</a></li>
+    <li><a href="#" class="nav-cta" onclick="openModal()">Начать бесплатно</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg-blob blob1"></div>
+  <div class="hero-bg-blob blob2"></div>
+
+  <div class="hero-content">
+    <div class="hero-tag">Сообщество и образование</div>
+    <h1 class="hero-title">
+      Твои деньги —<br>
+      твоя <em>свобода</em> и<br>
+      <span class="line-accent">уверенность</span>
+    </h1>
+    <p class="hero-sub">
+      Место для женщин, которые хотят разобраться в финансах, начать своё дело или найти стабильный доход — без сложных терминов и без осуждения.
+    </p>
+    <div class="hero-actions">
+      <a href="#" class="btn-primary" onclick="openModal()">
+        Начать бесплатно →
+      </a>
+      <a href="#modules" class="btn-ghost">
+        Что я получу?
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat-item">
+        <h3>12 000+</h3>
+        <p>женщин в сообществе</p>
+      </div>
+      <div class="stat-item">
+        <h3>87%</h3>
+        <p>увеличили доход</p>
+      </div>
+      <div class="stat-item">
+        <h3>4.9★</h3>
+        <p>средняя оценка</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="hero-card-stack">
+      <div class="h-card h-card-back"></div>
+      <div class="h-card h-card-mid"></div>
+      <div class="h-card h-card-front">
+        <h4>Мой прогресс</h4>
+        <div class="sub">Ноябрь 2024</div>
+        <div class="progress-item">
+          <div class="progress-label"><span>Бюджет семьи</span><span>90%</span></div>
+          <div class="progress-bar"><div class="progress-fill" style="width:90%"></div></div>
+        </div>
+        <div class="progress-item">
+          <div class="progress-label"><span>Подушка безопасности</span><span>65%</span></div>
+          <div class="progress-bar"><div class="progress-fill" style="width:65%"></div></div>
+        </div>
+        <div class="progress-item">
+          <div class="progress-label"><span>Свой бизнес</span><span>40%</span></div>
+          <div class="progress-bar"><div class="progress-fill" style="width:40%"></div></div>
+        </div>
+        <div class="progress-item">
+          <div class="progress-label"><span>Инвестиции</span><span>25%</span></div>
+          <div class="progress-bar"><div class="progress-fill" style="width:25%"></div></div>
+        </div>
+      </div>
+      <div class="badge"><span>★</span><small>TOP</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOR WHOM -->
+<section class="for-whom" id="for-whom">
+  <div class="reveal">
+    <div class="section-tag">Для кого это</div>
+    <h2 class="section-title">Ты узнаешь<br>себя здесь</h2>
+    <p class="section-sub">Это место для разных женщин — с разными ситуациями, но одним желанием: изменить свою жизнь.</p>
+  </div>
+
+  <div class="cards-grid reveal">
+    <div class="persona-card">
+      <span class="persona-icon">👶</span>
+      <h3>Мамы в декрете</h3>
+      <p>Хочешь зарабатывать, пока ребёнок спит? Мы покажем, как начать с нуля онлайн — гибко, в своём темпе.</p>
+    </div>
+    <div class="persona-card">
+      <span class="persona-icon">🔍</span>
+      <h3>В поиске работы</h3>
+      <p>Не можешь найти подходящую работу? Научим монетизировать навыки и создавать стабильный доход самостоятельно.</p>
+    </div>
+    <div class="persona-card">
+      <span class="persona-icon">💡</span>
+      <h3>Хочешь свой бизнес</h3>
+      <p>Есть идея, но не знаешь с чего начать? Пошагово покажем путь от идеи до первых клиентов и продаж.</p>
+    </div>
+    <div class="persona-card">
+      <span class="persona-icon">💸</span>
+      <h3>Не понимаешь финансы</h3>
+      <p>Деньги утекают, долги растут? Разберёмся вместе в бюджете, инвестициях и финансовом планировании.</p>
+    </div>
+    <div class="persona-card">
+      <span class="persona-icon">🔄</span>
+      <h3>Смена профессии</h3>
+      <p>Надоела старая работа? Поможем разобраться в новых направлениях и переквалифицироваться без стресса.</p>
+    </div>
+    <div class="persona-card">
+      <span class="persona-icon">🌱</span>
+      <h3>Только начинаешь</h3>
+      <p>Молодая, без опыта, но с большими амбициями? Это идеальное место для старта без ошибок и лишних трат.</p>
+    </div>
+  </div>
+</section>
+
+<!-- MODULES -->
+<section class="modules-section" id="modules">
+  <div class="reveal">
+    <div class="section-tag">Программа обучения</div>
+    <h2 class="section-title">Всё, что тебе<br>нужно <em>знать</em></h2>
+    <p class="section-sub">Структурированная программа от азов до уверенного финансового мышления и собственного дела.</p>
+  </div>
+
+  <div class="modules-layout">
+    <div class="module-list reveal">
+      <div class="module-item active" onclick="selectModule(this, 0)">
+        <div class="module-number">01</div>
+        <div class="module-info">
+          <h4>Финансовая грамотность с нуля</h4>
+          <p>Доходы, расходы, бюджет, долги — всё простым языком</p>
+        </div>
+      </div>
+      <div class="module-item" onclick="selectModule(this, 1)">
+        <div class="module-number">02</div>
+        <div class="module-info">
+          <h4>Подушка безопасности и сбережения</h4>
+          <p>Как копить даже при небольшом доходе</p>
+        </div>
+      </div>
+      <div class="module-item" onclick="selectModule(this, 2)">
+        <div class="module-number">03</div>
+        <div class="module-info">
+          <h4>Онлайн-доход и фриланс</h4>
+          <p>Найди, в чём твоя сила, и начни зарабатывать</p>
+        </div>
+      </div>
+      <div class="module-item" onclick="selectModule(this, 3)">
+        <div class="module-number">04</div>
+        <div class="module-info">
+          <h4>Свой бизнес от идеи до продаж</h4>
+          <p>Пошаговый план запуска без больших вложений</p>
+        </div>
+      </div>
+      <div class="module-item" onclick="selectModule(this, 4)">
+        <div class="module-number">05</div>
+        <div class="module-info">
+          <h4>Инвестиции для начинающих</h4>
+          <p>Как заставить деньги работать на тебя</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="module-visual reveal" id="moduleVisual">
+      <span class="module-visual-icon" id="mvIcon">📊</span>
+      <h3 id="mvTitle">Финансовая грамотность с нуля</h3>
+      <p id="mvDesc">Разберём всё с самого начала — без страха и сложных слов. Ты поймёшь, куда уходят деньги и как взять контроль в свои руки уже сегодня.</p>
+      <div class="module-lessons" id="mvLessons">
+        <div class="lesson-item">Что такое личный бюджет и зачем он нужен</div>
+        <div class="lesson-item">Как отследить расходы за 7 дней</div>
+        <div class="lesson-item">Правило 50/30/20 — просто и эффективно</div>
+        <div class="lesson-item">Как избавиться от кредитов и долгов</div>
+        <div class="lesson-item">Финансовые цели: как ставить и достигать</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section class="tools-section" id="tools">
+  <div class="reveal" style="text-align:center">
+    <div class="section-tag" style="justify-content:center">Инструменты</div>
+    <h2 class="section-title">Практические<br><em>помощники</em></h2>
+    <p class="section-sub" style="margin:0 auto">Всё необходимое уже внутри платформы. Никаких сторонних подписок.</p>
+  </div>
+
+  <div class="tools-grid reveal">
+    <div class="tool-card">
+      <span class="tool-icon">📋</span>
+      <h4>Планировщик бюджета</h4>
+      <p>Умная таблица доходов и расходов с автоматическим анализом</p>
+    </div>
+    <div class="tool-card">
+      <span class="tool-icon">🎯</span>
+      <h4>Трекер целей</h4>
+      <p>Визуализируй мечты и отслеживай прогресс к финансовой свободе</p>
+    </div>
+    <div class="tool-card">
+      <span class="tool-icon">💬</span>
+      <h4>Чат поддержки</h4>
+      <p>Живое сообщество из 12 000+ женщин — задавай вопросы 24/7</p>
+    </div>
+    <div class="tool-card">
+      <span class="tool-icon">📈</span>
+      <h4>Калькулятор дохода</h4>
+      <p>Рассчитай потенциальный доход от фриланса или бизнеса</p>
+    </div>
+    <div class="tool-card">
+      <span class="tool-icon">🧮</span>
+      <h4>Кредитный калькулятор</h4>
+      <p>Узнай реальную стоимость кредита и стратегию погашения</p>
+    </div>
+    <div class="tool-card">
+      <span class="tool-icon">📓</span>
+      <h4>Финансовый дневник</h4>
+      <p>Записывай мысли, инсайты и отмечай маленькие победы</p>
+    </div>
+    <div class="tool-card">
+      <span class="tool-icon">🤝</span>
+      <h4>Менторство</h4>
+      <p>Еженедельные встречи с экспертами-женщинами в финансах</p>
+    </div>
+    <div class="tool-card">
+      <span class="tool-icon">📚</span>
+      <h4>Библиотека материалов</h4>
+      <p>200+ статей, шаблонов и руководств в свободном доступе</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="reviews">
+  <div class="reveal">
+    <div class="section-tag">Истории успеха</div>
+    <h2 class="section-title">Они уже<br><em>изменили</em> жизнь</h2>
+    <p class="section-sub">Реальные истории женщин из нашего сообщества. Без прикрас — только правда.</p>
+  </div>
+
+  <div class="testi-grid reveal">
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">Я была в декрете и казалось, что о своих деньгах можно забыть. За три месяца на платформе я запустила ручной бизнес и теперь зарабатываю больше, чем на прежней работе.</p>
+      <div class="testi-author">
+        <div class="testi-avatar av1">🌸</div>
+        <div>
+          <div class="testi-name">Анна Серова</div>
+          <div class="testi-role">Мама двоих детей, г. Москва</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">Полгода не могла найти работу. Здесь меня научили монетизировать навыки — теперь я фриланс-дизайнер с клиентами из разных стран. Доход вырос в 2,5 раза.</p>
+      <div class="testi-author">
+        <div class="testi-avatar av2">🌿</div>
+        <div>
+          <div class="testi-name">Марина Ковалёва</div>
+          <div class="testi-role">Дизайнер, г. Санкт-Петербург</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">Финансы были для меня тёмным лесом. Модуль о бюджетировании открыл глаза — мы с мужем наконец погасили кредит и начали копить на квартиру.</p>
+      <div class="testi-author">
+        <div class="testi-avatar av3">🦋</div>
+        <div>
+          <div class="testi-name">Елена Фомина</div>
+          <div class="testi-role">Педагог, г. Екатеринбург</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="reveal">
+    <h2 class="section-title" style="color:white">Твой новый путь<br>начинается <em style="color:var(--blush)">сегодня</em></h2>
+    <p class="section-sub">Первый шаг — самый трудный. Мы будем рядом на каждом следующем.</p>
+    <div class="cta-actions">
+      <a href="#" class="btn-white" onclick="openModal()">🎁 Начать бесплатно</a>
+      <a href="#modules" class="btn-outline-white">Узнать больше</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a href="#" class="nav-logo">She Capital</a>
+      <p>Финансовое образование и поддержка для женщин, которые хотят большего.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Обучение</h5>
+      <ul>
+        <li><a href="#">Финансы с нуля</a></li>
+        <li><a href="#">Онлайн-доход</a></li>
+        <li><a href="#">Свой бизнес</a></li>
+        <li><a href="#">Инвестиции</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Сообщество</h5>
+      <ul>
+        <li><a href="#">Форум</a></li>
+        <li><a href="#">Менторы</a></li>
+        <li><a href="#">Вебинары</a></li>
+        <li><a href="#">Истории успеха</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Компания</h5>
+      <ul>
+        <li><a href="#">О нас</a></li>
+        <li><a href="#">Блог</a></li>
+        <li><a href="#">Контакты</a></li>
+        <li><a href="#">Политика конфид.</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2024 She Capital. Все права защищены.</span>
+    <span>Сделано с ❤️ для женщин Казахстана и СНГ</span>
+  </div>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal" onclick="closeModal(event)">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModalDirect()">✕</button>
+    <h2>Начни <em>бесплатно</em></h2>
+    <p>Присоединись к 12 000+ женщин, которые уже изменили своё финансовое будущее. Первые 7 дней — абсолютно бесплатно.</p>
+    <div class="form-group">
+      <label>Твоё имя</label>
+      <input type="text" placeholder="Как тебя зовут?">
+    </div>
+    <div class="form-group">
+      <label>Email</label>
+      <input type="email" placeholder="твой@email.ru">
+    </div>
+    <div class="form-group">
+      <label>Моя ситуация</label>
+      <select>
+        <option>В декрете</option>
+        <option>Ищу работу</option>
+        <option>Хочу свой бизнес</option>
+        <option>Хочу разобраться в финансах</option>
+        <option>Меняю профессию</option>
+        <option>Только начинаю</option>
+      </select>
+    </div>
+    <button class="form-submit" onclick="submitForm()">Получить доступ бесплатно →</button>
+    <p class="form-note">🔒 Без спама. Только полезные материалы.</p>
+  </div>
+</div>
+<script src="./womenbiz.js"></script>
+</body>
+</html>
